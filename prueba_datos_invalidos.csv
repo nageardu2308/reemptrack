@@ -1,0 +1,8 @@
+id,docente_titular,escuela,curso,grupo,docente_reemplazo,fecha,hora_inicio,hora_fin,lugar,justificacion,tipo_pago,fecha_activacion,fecha_desactivacion,fecha_correo_pago,mes_pago
+R001,SALAZAR MONTES ANA LUCIA,Ing. Industrial,GESTIÓN DE OPERACIONES,A,DIAZ CORNEJO LAURA SOFIA,2026-08-17,15:00,18:00,Lab. Proc. Ind.,Comisión de servicio,No pago,2026-08-16,2026-08-18,,
+X001,SALAZAR MONTES ANA LUCIA,Ing. Industrial,GESTIÓN DE OPERACIONES,A,DIAZ CORNEJO LAURA SOFIA,2026-08-17,15:00,18:00,Lab. Proc. Ind.,Comisión de servicio,No pago,2026-08-16,2026-08-18,,
+X002,FLORES ROJAS ROSA MARIA,Ing. Sistemas,SISTEMAS ERP,B,,2026-08-20,09:00,12:00,Lab. Hidráulica,Licencia,Pago,2026-08-19,2026-08-23,,
+X003,HUAMAN TORRES RAUL ENRIQUE,Ing. Industrial,GESTIÓN DE OPERACIONES,A,NUÑEZ PRADO CARMEN ROSA,31/02/2026,15:00,18:00,Lab. Cómputo 2,Consulta médica,No pago,2026-08-20,2026-08-23,,
+X004,SALAZAR MONTES ANA LUCIA,Ing. Civil,MECÁNICA DE FLUIDOS II,B,ORTIZ BRAVO MARCO ANTONIO,2026-08-24,15:00,13:00,Aula 305,Comisión de servicio,Pago,2026-08-22,2026-08-29,2026-09-04,Set.
+X005,RAMOS QUISPE LUIS ALBERTO,Ing. Industrial,GESTIÓN DE OPERACIONES,C,NUÑEZ PRADO CARMEN ROSA,2026-08-25,10:00,12:00,Lab. Proc. Ind.,Descanso médico,Gratis,,,,
+X006,CASTRO VELA MARIA ELENA,,,B,SOTO MEDINA JULIO CESAR,2026-08-31,10:00,12:00,Lab. Cómputo 2,Licencia,Compensación,2026-08-28,2026-09-04,,
