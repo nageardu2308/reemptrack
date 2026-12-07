@@ -2,19 +2,21 @@
 
 Aplicación web sin servidor para controlar los cuatro pasos de cada reemplazo docente: notificar al docente reemplazante, activar el aula virtual antes de la clase, desactivarlo después de la clase y enviar el correo de pago cuando corresponde (`notificar → activar → desactivar → correo de pago`).
 
-- Aplicación publicada: `https://nageardu2308.github.io/reemptrack/`
-- Datos de ejemplo: ficticios ([datos/reemplazos_ficticios.csv](datos/reemplazos_ficticios.csv)), embebidos en `index.html`.
+- Aplicación publicada: https://nageardu2308.github.io/reemptrack/
+- Repositorio: https://github.com/nageardu2308/reemptrack
+- Construida con: Antigravity (agente de IA de Google)
+- Datos de ejemplo: ficticios ([reemplazos_ficticios.csv](reemplazos_ficticios.csv)), también embebidos en `index.html`.
 
 ## Cómo ejecutarla
 
 ### Opción 1: en tu computadora (sin instalar nada)
-1. Descarga o copia la carpeta `reemptrack_kit/` completa.
+1. Descarga el repositorio (botón **Code → Download ZIP**) y descomprímelo.
 2. Haz doble clic en `index.html`. Se abrirá directamente en tu navegador (Chrome, Edge o Firefox).
 3. En la primera apertura se cargan automáticamente los 36 reemplazos de ejemplo incluidos dentro de `index.html`.
 4. Ajusta la **«Fecha de corte»** en la cabecera para evaluar los estados y alertas a una fecha específica. El botón **«Hoy»** la devuelve a la fecha actual.
 
 ### Opción 2: GitHub Pages
-1. Sube `index.html` (y, si deseas conservar los CSV de referencia, la carpeta `datos/`) a un repositorio de GitHub.
+1. Sube `index.html` (y, si deseas, los CSV de ejemplo) a un repositorio de GitHub.
 2. En el repositorio, entra a **Settings → Pages**, elige la rama `main` y la carpeta `/ (root)`, y guarda.
 3. En uno o dos minutos la aplicación quedará disponible en `https://<tu-usuario>.github.io/<repositorio>/`.
 
@@ -69,6 +71,8 @@ Tanto en la carga de CSV como en el formulario de registro se rechazan registros
 - Campos obligatorios vacíos (`id`, `docente_titular`, `escuela`, `curso`, `grupo`, `docente_reemplazo`, `fecha`, `hora_inicio`, `hora_fin`, `lugar`, `justificacion`, `tipo_pago`).
 - Fechas inexistentes o fuera del formato `AAAA-MM-DD` (también en `fecha_activacion`, `fecha_desactivacion`, `fecha_correo_pago` y `fecha_notificacion`).
 - Horas fuera del formato `HH:MM` o con `hora_fin` menor o igual a `hora_inicio`.
+- Horas fuera del horario de clases (solo horas completas, entre 07:00 y 23:00).
+- Docente reemplazante igual al docente titular.
 - `tipo_pago` distinto de `Pago`, `Compensación`, `No pago` o `Marcación` (insensible a tildes y mayúsculas).
 - `notificado_por` (cuando se incluye) distinto de `Directora de departamento` o `Asistente administrativa`.
 - Duplicados: `id` repetido, o mismo docente titular, curso, grupo, fecha y hora de inicio.
@@ -80,11 +84,11 @@ Tanto en la carga de CSV como en el formulario de registro se rechazan registros
 
 Las dos últimas columnas (`fecha_notificacion` y `notificado_por`) son opcionales al importar CSV para mantener compatibilidad con archivos anteriores.
 
-El archivo `datos/prueba_datos_invalidos.csv` permite verificar estas reglas: carga la línea válida y rechaza las líneas 3 a 8 indicando línea y motivo.
+El archivo `prueba_datos_invalidos.csv` permite verificar estas reglas: carga la línea válida y rechaza las líneas 3 a 8 indicando línea y motivo.
 
-## Archivos del kit
+## Archivos del repositorio
 - `index.html`: aplicación web completa (incluye los 36 reemplazos ficticios embebidos).
 - `index_v1.html`: copia de respaldo de la primera versión.
 - `README.md`: documentación y guía de uso.
-- `datos/reemplazos_ficticios.csv`: 36 reemplazos de ejemplo.
-- `datos/prueba_datos_invalidos.csv`: archivo de prueba para validaciones de CSV.
+- `reemplazos_ficticios.csv`: 36 reemplazos de ejemplo.
+- `prueba_datos_invalidos.csv`: archivo de prueba para validaciones de CSV.
